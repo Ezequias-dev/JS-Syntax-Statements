@@ -8,3 +8,8 @@ const fname = 'John';
 const lname = "Doe";
 
 console.log("Hello," + ' ' + fname + " " + lname);
+
+let car1, car2, car3;
+car1 = "BMW"; car2 = "Mercedes"; car3 = car1 + " " + car2;
+
+console.log(car3);
