@@ -13,3 +13,8 @@ let car1, car2, car3;
 car1 = "BMW"; car2 = "Mercedes"; car3 = car1 + " " + car2;
 
 console.log(car3);
+
+function hello() {
+  document.getElementById("demo").innerHTML = 
+  "Hello Dolly";
+}
